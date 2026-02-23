@@ -1,0 +1,85 @@
+.list-conatiner-div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  place-items: center;
+   margin-bottom: 50px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .list-conatiner-div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .list-conatiner-div {
+    grid-template-columns: 1fr;
+  }
+}
+
+.add-new-task-btn{
+  background-color: black;
+  font-size: 30px;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 40px;
+  cursor: pointer;
+
+}
+
+.add-new-task-btn:hover{
+  background-color: white;
+  color: black;
+}
+
+/* ===============================
+   ADD NEW TASK CARD
+================================ */
+
+.add-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px dashed rgba(99, 102, 241, 0.4);
+  background: linear-gradient(
+    135deg,
+    #eef2ff,
+    #f8fafc
+  );
+
+  color: #4338ca;
+  transition: all 0.35s ease;
+}
+
+/* Hover effect */
+.add-card:hover {
+  background: linear-gradient(
+    135deg,
+    #e0e7ff,
+    #eef2ff
+  );
+  border-color: #6366f1;
+  box-shadow: 0 25px 60px rgba(99, 102, 241, 0.35);
+}
+
+/* Button styling */
+.add-new-task-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Plus icon animation */
+.add-card:hover .add-new-task-btn {
+  transform: scale(1.05);
+}

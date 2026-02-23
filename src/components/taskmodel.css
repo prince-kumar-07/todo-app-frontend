@@ -1,0 +1,193 @@
+/* Overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.45);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+ 
+}
+
+/* Modal box */
+.modal-box {
+  width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 22px;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.15),
+    0 10px 20px rgba(0, 0, 0, 0.08);
+  animation: modalPop 0.25s ease;
+  
+  
+}
+
+/* Title */
+.add-task-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 18px;
+  text-align: center;
+  font-size: 30px;
+  }
+
+/* Inputs */
+.input-title,
+.input-description {
+  width: 90%;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-family: inherit;
+
+  border-radius: 12px;
+  border: 1.5px solid #e5e7eb;
+  outline: none;
+
+  background: #f9fafb;
+  color: #111827;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.input-description {
+  min-height: 120px;
+  resize: vertical;
+  margin-top: 12px;
+}
+
+/* Placeholder */
+.input-title::placeholder,
+.input-description::placeholder {
+  color: #9ca3af;
+}
+
+/* Hover */
+.input-title:hover,
+.input-description:hover {
+  background: #ffffff;
+}
+
+/* Focus */
+.input-title:focus,
+.input-description:focus {
+  background: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* Buttons */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.modal-actions button {
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background-color 0.15s ease;
+}
+
+/* Cancel */
+.cancel-btn {
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+
+.cancel-btn:hover {
+  background: #e5e7eb;
+}
+
+/* Primary */
+.add-task {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+}
+
+.add-task:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.45);
+}
+
+.modal-actions button:active {
+  transform: scale(0.97);
+}
+
+/* Animation */
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+
+.input-status {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 12px;
+  font-size: 15px;
+  font-family: inherit;
+
+  border-radius: 12px;
+  border: 1.5px solid #e5e7eb;
+  outline: none;
+
+  background-color: #f9fafb;
+  color: #111827;
+
+  appearance: none;
+  cursor: pointer;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='%239ca3af' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 7.5l4.5 4.5 4.5-4.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.input-status:hover {
+  background-color: #ffffff;
+}
+
+.input-status:focus {
+  background-color: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+.input-label {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 6px;
+
+  font-size: 25px;
+  font-weight: 600;
+  color: #374151;
+  letter-spacing: 0.3px;
+  text-align: center;
+}
